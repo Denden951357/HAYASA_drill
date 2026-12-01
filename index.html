@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>速さマスター｜5年算数</title>
+<style>
+:root{--ink:#18334a;--muted:#526b80;--navy:#173952;--teal:#087e82;--pale:#e7f5f3;--blue:#2465bd;--paper:#fff;--edge:#dbe6ee;--gold:#f4c44b;--red:#a23a27;--green:#13764d;--shadow:0 8px 28px #15374a12}*{box-sizing:border-box}body{margin:0;font-family:"BIZ UDPGothic","Noto Sans JP","Meiryo",sans-serif;background:#edf4f8;color:var(--ink);min-height:100vh;line-height:1.55}button{font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}button:focus-visible,input:focus-visible{outline:4px solid #e7a720;outline-offset:3px}button:disabled{cursor:default}button:not(:disabled):active{transform:translateY(2px)}.shell{max-width:1260px;margin:auto;padding:16px 24px 20px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}.brand{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:900;letter-spacing:.02em}.logo{width:45px;height:45px;display:grid;place-items:center;color:white;background:var(--teal);border-radius:14px;font-size:26px}.small{font-size:13px;color:var(--muted);font-weight:700;letter-spacing:.07em}.home{border:1px solid #b9ccd8;background:white;color:var(--ink);padding:9px 18px;border-radius:12px;font-weight:700;min-height:44px}.card{background:white;border:1px solid var(--edge);border-radius:22px;box-shadow:var(--shadow)}.view[hidden]{display:none!important}.start{padding:28px 38px;display:grid;grid-template-columns:1fr 1.05fr;gap:30px;align-items:center;min-height:520px}.eyebrow{color:var(--teal);font-size:15px;font-weight:900;letter-spacing:.13em}.start h1{font-size:clamp(34px,4vw,52px);line-height:1.16;margin:10px 0 18px;letter-spacing:.02em}.start p{font-size:20px;margin:0 0 18px}.stepsIntro{display:grid;gap:8px;margin:20px 0}.introRow{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:700}.num{display:inline-grid;place-items:center;background:var(--pale);color:var(--teal);width:32px;height:32px;border-radius:10px;font-weight:900;flex:none}.setup{background:#f3f8fb;border:1px solid var(--edge);border-radius:20px;padding:23px}.setup h2{font-size:21px;margin:0 0 13px}.modes{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mode{padding:15px 8px;min-height:66px;background:white;border:2px solid #c8dae5;border-radius:14px;color:var(--ink);font-size:20px;font-weight:800}.mode[aria-pressed=true]{background:var(--pale);border-color:var(--teal);color:#056467;box-shadow:0 0 0 1px var(--teal)}.opt{display:flex;align-items:flex-start;gap:10px;font-weight:700;margin:18px 0;font-size:16px}.opt input{width:24px;height:24px;accent-color:var(--teal);margin:2px 0 0;flex:none}.opt small{display:block;color:var(--muted);font-weight:400;font-size:14px}.primary{background:var(--teal);color:white;border:0;border-bottom:4px solid #065d60;border-radius:15px;font-size:23px;font-weight:900;min-height:58px;padding:12px 25px}.primary:hover{background:#076d71}.wide{width:100%}.setupNote{font-size:14px!important;color:var(--muted);margin:12px 0 0!important;text-align:center}.hud{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;margin-bottom:11px}.track{height:10px;background:#d9e6ed;border-radius:9px;overflow:hidden;margin-top:6px}.fill{background:var(--teal);height:100%;width:0;transition:width .25s}.counter{font-size:19px;font-weight:900}.stat{background:white;border:1px solid var(--edge);border-radius:13px;padding:6px 16px;min-width:114px;text-align:center;font-size:14px;color:var(--muted);font-weight:700}.stat strong{font-size:23px;color:var(--ink);margin:0 3px}.playgrid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:14px;align-items:stretch}.question,.answer{padding:20px 24px;min-width:0}.tag{display:inline-block;background:var(--pale);color:#08696c;border-radius:9px;padding:5px 12px;font-size:16px;font-weight:900}.question h2{font-size:clamp(22px,2.35vw,33px);line-height:1.65;white-space:pre-line;margin:14px 0 16px;font-weight:750;overflow-wrap:anywhere}.question h2 b{color:#075d8e}.question .ask{display:block;margin-top:9px;color:#075d8e;font-weight:900}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;border-top:1px solid var(--edge);padding-top:14px}.fact{background:#f1f6fa;border-radius:11px;text-align:center;padding:9px 3px}.fact span{font-size:13px;display:block;color:var(--muted);font-weight:700}.fact strong{display:block;font-size:clamp(15px,1.65vw,22px);overflow-wrap:anywhere;margin-top:3px}.fact.target{background:#fff3cc;border:1px solid #f1d57b}.fact.target strong{color:#805000}.hint{background:#fff7dc;border-radius:11px;color:#765219;font-size:15px;font-weight:700;padding:9px 12px;margin-top:12px}.hint[hidden]{display:none}.stepbar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:13px}.step{background:#edf2f6;color:#526b80;border-radius:10px;padding:8px 3px;text-align:center;font-size:13px;font-weight:800;line-height:1.3;min-height:48px}.step span{display:block;font-size:17px}.step.current{background:var(--teal);color:white}.step.done{background:#dff4e8;color:var(--green)}.answer h2{font-size:clamp(20px,2.2vw,29px);margin:0 0 11px;line-height:1.35}.choices{display:grid;grid-template-columns:1fr;gap:10px}.choice{width:100%;background:#f8fbfd;border:2px solid #b4cadb;border-radius:15px;min-height:76px;padding:12px 15px;display:flex;gap:12px;align-items:center;text-align:left;font-size:clamp(21px,2.3vw,32px);font-weight:800;color:var(--navy);line-height:1.4}.choice:hover:not(:disabled){background:#edf5ff;border-color:var(--blue)}.letter{display:grid;place-items:center;background:#e1eaf3;color:#385775;border-radius:10px;min-width:40px;height:40px;font-size:21px;flex:none}.choice.good{background:#e3f6e9;border-color:#22925d;color:#11673f}.choice.good .letter{background:#22925d;color:white}.choice.bad{background:#fff1e9;border-color:#c65f46;color:var(--red)}.choice.bad .letter{background:#c65f46;color:white}.choice:disabled:not(.good):not(.bad){opacity:.55}.feedback{min-height:43px;margin:10px 0 8px;font-size:17px;font-weight:800;display:flex;align-items:center;color:var(--muted)}.feedback.ok{color:var(--green)}.feedback.no{color:var(--red)}.next{min-height:54px;font-size:21px}.next:disabled{background:#dce6eb;color:#6a8191;border-color:#c6d4dc}.history{display:flex;gap:7px;flex-wrap:wrap;align-items:center;min-height:40px;margin-top:12px}.history span{background:white;border:1px solid #c7dcd8;border-radius:10px;padding:5px 10px;font-size:14px;color:#25644e;font-weight:700}.history .label{background:transparent;border:0;color:var(--muted);padding-left:0}.footer{margin-top:8px;font-size:13px;color:var(--muted);text-align:center}.result{padding:32px;text-align:center;max-width:880px;margin:16px auto}.result h1{font-size:clamp(34px,4.5vw,55px);margin:8px 0}.medal{font-size:64px;line-height:1}.scoreBig{color:var(--teal);font-size:70px;font-weight:900;line-height:1.25}.scoreBig small{font-size:25px}.result p{font-size:19px;margin:8px 0 17px}.summaryGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:20px auto;max-width:680px}.summaryGrid div{background:#f1f7fa;border:1px solid var(--edge);border-radius:13px;padding:10px 5px;font-weight:700;font-size:15px}.summaryGrid strong{display:block;font-size:25px;color:var(--teal)}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.secondary{background:white;border:2px solid #a8bdcc;border-radius:15px;min-height:58px;padding:10px 25px;font-size:19px;font-weight:800;color:var(--ink)}.confetti{font-size:27px;letter-spacing:.6em;color:#c38a17}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(min-width:1000px) and (max-height:700px){.shell{padding:9px 20px}.top{margin-bottom:7px}.logo{width:38px;height:38px}.hud{margin-bottom:8px}.question,.answer{padding:15px 19px}.question h2{margin:10px 0;font-size:26px}.stepbar{margin-bottom:9px}.choice{min-height:65px}.feedback{min-height:35px;margin:6px 0}.history{margin-top:7px}.start{min-height:0;padding:20px 30px}.setup{padding:16px}.mode{min-height:53px;padding:9px 6px}.opt{margin:12px 0}.setupNote{margin-top:8px!important}.result{padding:19px}}
+@media(max-width:850px){.shell{padding:12px}.playgrid,.start{grid-template-columns:1fr}.start{min-height:0;padding:23px;gap:18px}.brand{font-size:19px}.question,.answer{padding:17px}.question h2{font-size:24px}.choice{font-size:24px}.hud{gap:6px}.stat{padding:5px 8px;min-width:82px}.stat strong{font-size:19px}.summaryGrid{grid-template-columns:repeat(2,1fr)}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body><main class="shell">
+<header class="top"><div class="brand"><div class="logo" aria-hidden="true">➜</div><div>速さマスター<div class="small">５年生 算数 ｜ くり返しドリル</div></div></div><button class="home" id="homeBtn" hidden>🏠 コース選択へ</button></header>
+<section id="start" class="view card start"><div><div class="eyebrow">４つのステップでマスター！</div><h1>速さ・道のり・時間<br>にチャレンジ！</h1><p>文章問題を読んで、２つの答えから正しいものを選ぼう。</p><div class="stepsIntro"><div class="introRow"><span class="num">1</span>言葉の式を選ぶ</div><div class="introRow"><span class="num">2</span>数字の式を選ぶ</div><div class="introRow"><span class="num">3</span>答えの数字を選ぶ</div><div class="introRow"><span class="num">4</span>単位つきの答えを選ぶ</div></div></div><div class="setup"><h2>練習したいコースを選ぼう</h2><div class="modes" aria-label="コース"><button class="mode" data-mode="mixed" aria-pressed="true">🌟 ミックス</button><button class="mode" data-mode="speed" aria-pressed="false">速さ</button><button class="mode" data-mode="distance" aria-pressed="false">道のり</button><button class="mode" data-mode="time" aria-pressed="false">時間</button><button class="mode" data-mode="hourToMinute" aria-pressed="false">時速 → 分速</button><button class="mode" data-mode="minuteToSecond" aria-pressed="false">分速 → 秒速</button></div><label class="opt"><input type="checkbox" id="convert"><span>単位をそろえる問題も出す<small>例：2.6km を 2600m に直して考える問題<br>※速さ・道のり・時間の文章問題が対象</small></span></label><button id="startBtn" class="primary wide">スタート！ ▶</button><p class="setupNote">10問・100点満点 ｜ 時間制限なし ｜ 何度でも練習<br>１回目で正解すると得点が入るよ。</p></div></section>
+<section id="play" class="view" hidden><div class="hud"><div><div class="counter" id="counter">第 1 問 / 10 問</div><div class="track" role="progressbar" aria-label="進みぐあい" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0" id="progress"><div class="fill" id="fill"></div></div></div><div class="stat">得点 <strong id="score">0</strong> /100</div><div class="stat">クリア <strong id="cleared">0</strong> /10</div></div>
+<div class="playgrid"><article class="card question"><div class="tag" id="tag"></div><h2 id="question"></h2><div class="facts" id="facts"></div><div class="hint" id="hint" hidden></div></article><article class="card answer"><div class="stepbar" id="stepbar"></div><h2 id="prompt"></h2><div class="choices" id="choices"></div><div class="feedback" id="feedback" role="status" aria-live="polite"></div><button class="primary next wide" id="nextBtn" disabled>次のステップへ ▶</button></article></div><div id="history" class="history" aria-label="ここまでの答え"></div><div class="footer">まちがえても大丈夫。正しい答えを選び直して進もう！</div></section>
+<section id="result" class="view card result" hidden><div class="confetti" aria-hidden="true">✦ ★ ✦</div><div class="medal" aria-hidden="true">🏆</div><h1>おめでとう！ 10問クリア！</h1><div class="scoreBig"><span id="finalScore"></span><small> 点 / 100点</small></div><p id="resultMsg"></p><div style="font-weight:800;color:#526b80">１回目で正解した数</div><div class="summaryGrid" id="summary"></div><div class="actions"><button class="primary" id="againBtn">もう一度チャレンジ！ ↻</button><button class="secondary" id="changeBtn">コースを変える</button></div><p class="setupNote">もう一度始めると、ちがう数字の問題が出るよ。</p></section>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), pick=a=>a[Math.floor(Math.random()*a.length)], shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const TYPES=['speed','distance','time'];
+const CONVERSIONS=['hourToMinute','minuteToSecond'];
+const ALL_TYPES=[...TYPES,...CONVERSIONS];
+const names={speed:'速さ',distance:'道のり',time:'時間',hourToMinute:'分速',minuteToSecond:'秒速',hourSpeed:'時速',minuteSpeed:'分速',secondSpeed:'秒速'};
+const stageNames=['言葉の式','数字の式','答えの数字','単位つき'];
+const prompts=['正しい言葉の式はどっち？','数字を入れた式はどっち？','計算した答えはどっち？','正しい単位つきの答えはどっち？'];
+const points=[2,3,3,2];
+const profiles=[
+{who:'車',verb:'走',d:'km',t:'時間',speeds:[30,40,50,60,70,80,90],times:[2,3,4,5,6]},
+{who:'電車',verb:'走',d:'km',t:'時間',speeds:[40,50,60,70,80,90,100,120],times:[2,3,4,5]},
+{who:'ツバメ',verb:'飛',d:'km',t:'時間',speeds:[40,50,60,70,80],times:[2,3,4,5]},
+{who:'船',verb:'進',d:'km',t:'時間',speeds:[20,25,30,40,50],times:[2,3,4,5,6]},
+{who:'台風',verb:'進',d:'km',t:'時間',speeds:[20,25,30,40,50],times:[2,3,4,5,6,8]},
+{who:'歩いている人',verb:'進',d:'m',t:'分',speeds:[50,60,65,70,75,80,90],times:[2,3,4,5,6,8,10,20,30,40]},
+{who:'自転車',verb:'進',d:'m',t:'分',speeds:[100,120,150,180,200,250,300],times:[2,3,4,5,6,8,10,20]},
+{who:'カモメ',verb:'飛',d:'m',t:'分',speeds:[400,500,600,700,800,900],times:[2,3,4,5,6,8,10]},
+{who:'走っている人',verb:'進',d:'m',t:'秒',speeds:[3,4,5,6,7,8],times:[10,15,20,25,30,40,50]},
+{who:'ウサギ',verb:'進',d:'m',t:'秒',speeds:[5,6,7,8,9,10,12],times:[5,10,15,20,25,30]},
+{who:'イルカ',verb:'進',d:'m',t:'秒',speeds:[4,5,6,8,10,12],times:[5,10,15,20,25,30]},
+{who:'バショウカジキ',verb:'進',d:'km',t:'時間',speeds:[60,70,80,90,100],times:[2,3,4,5]}
+];
+const speedLabel=t=>({時間:'時速',分:'分速',秒:'秒速'})[t];
+const speedText=(s,d,t)=>speedLabel(t)+s+d;
+const fmt=n=>String(n);
+function differentNumber(n,other){const candidates=[n+Math.max(1,Math.floor(n/10)),n*2,n+10,Math.max(1,n-1),other].filter(x=>Number.isInteger(x)&&x>0&&x!==n);return pick([...new Set(candidates)])}
+// 道のりの単位を変えず、60で割るだけの速さの換算問題。
+const hourMinuteProfiles=[
+ {who:'車',verb:'走って',values:[500,600,700,800,900,1000,1200,1500]},
+ {who:'電車',verb:'走って',values:[600,800,900,1000,1200,1400,1500,1600]},
+ {who:'自転車',verb:'進んで',values:[150,200,250,300,350,400]},
+ {who:'ツバメ',verb:'飛んで',values:[600,700,800,900,1000,1100,1200]},
+ {who:'カモメ',verb:'飛んで',values:[400,500,600,700,800,900]},
+ {who:'船',verb:'進んで',values:[200,250,300,350,400,500,600]},
+ {who:'歩いている人',verb:'進んで',values:[50,60,70,80,90,100]}
+];
+const minuteSecondProfiles=[
+ {who:'走っている人',verb:'進んで',values:[2,3,4,5,6,7,8]},
+ {who:'自転車',verb:'進んで',values:[2,3,4,5,6,7]},
+ {who:'車',verb:'走って',values:[5,8,10,12,15,18,20,25]},
+ {who:'電車',verb:'走って',values:[8,10,12,15,18,20,25,30]},
+ {who:'ツバメ',verb:'飛んで',values:[8,10,12,15,18,20]},
+ {who:'カモメ',verb:'飛んで',values:[6,8,10,12,14,15]},
+ {who:'イルカ',verb:'進んで',values:[3,4,5,6,8,10,12]},
+ {who:'ウサギ',verb:'進んで',values:[4,5,6,7,8,9,10]}
+];
+function makeSpeedConversion(type){
+ const hour=type==='hourToMinute', from=hour?'時速':'分速', to=hour?'分速':'秒速';
+ const p=pick(hour?hourMinuteProfiles:minuteSecondProfiles), n=pick(p.values), given=n*60;
+ const unit='m', source=from+given+unit, answer=to+n+unit;
+ const targetKey=hour?'minuteSpeed':'secondSpeed', sourceKey=hour?'hourSpeed':'minuteSpeed';
+ return {type,target:to,targetKey,text:`${p.who}は、${source}で${p.verb}います。`,ask:`この速さを${to}で表すと何mですか。`,facts:{[sourceKey]:source,[targetKey]:'？'},hint:hour?'1時間＝60分':'1分＝60秒',conversionKey:'speedUnit',pairs:[
+ [to+'＝'+from+'÷60',to+'＝'+from+'×60'],
+ [`${given} ÷ 60`,`${given} × 60`],
+ [fmt(n),fmt(differentNumber(n,given))],
+ [answer,from+n+unit]
+ ],signature:[type,p.who,given].join('|'),mathKey:[type,given,unit].join('|')};
+}
+function makeQuestion(type,conversion=false){
+ if(CONVERSIONS.includes(type))return makeSpeedConversion(type);
+ let p=pick(profiles),s=pick(p.speeds),t=pick(p.times),d=s*t;
+ let shownD=d+p.d,shownT=t+p.t,hint='',conversionKey='';
+ if(conversion){
+  // 単位をそろえてから、必ず整数で計算できる問題を作る。
+  const variant=pick(['distance','time']);
+  if(variant==='distance' && type!=='distance'){
+   p=pick(profiles.filter(x=>x.d==='m'&&x.t==='分'));s=pick(p.speeds);t=pick([10,20,30,40,50,60]);d=s*t;
+   shownD=fmt(d/1000)+'km';shownT=t+p.t;hint=`1km＝1000m　だから、${shownD}＝${d}m`;conversionKey='d';
+  }else if(type!=='time'){
+   p=pick(profiles.filter(x=>x.t==='分'||x.t==='秒'));s=pick(p.speeds);t=pick([60,120,180]);d=s*t;shownD=d+p.d;
+   const alt=p.t==='分'?'時間':'分';shownT=(t/60)+alt;hint=`1${alt}＝60${p.t}　だから、${shownT}＝${t}${p.t}`;conversionKey='t';
+  }else{
+   p=pick(profiles.filter(x=>x.d==='m'&&x.t==='分'));s=pick(p.speeds);t=pick([10,20,30,40,50,60]);d=s*t;shownD=fmt(d/1000)+'km';shownT=t+p.t;hint=`1km＝1000m　だから、${shownD}＝${d}m`;conversionKey='d';
+  }
+ }
+ const sp=speedText(s,p.d,p.t), target=names[type], v=({飛:'飛んで',走:'走って',進:'進んで'})[p.verb];
+ let text,ask,formula,wrongFormula,expr,wrongExpr,n,unitAnswer,wrongUnit;
+ if(type==='speed'){
+  text=`${p.who}は、${shownT}で${shownD}${v}います。`;
+  ask=`${p.who}の${speedLabel(p.t)}は何${p.d}ですか。`;
+  formula='速さ＝道のり÷時間';wrongFormula='速さ＝時間÷道のり';expr=`${d} ÷ ${t}`;wrongExpr=`${t} ÷ ${d}`;n=s;unitAnswer=sp;
+  wrongUnit=speedLabel(pick(['時間','分','秒'].filter(x=>x!==p.t)))+s+p.d;
+ }else if(type==='distance'){
+  text=`${p.who}は、${sp}で${v}います。`;
+  ask=`${shownT}では何${p.d}進みますか。`;
+  formula='道のり＝速さ×時間';wrongFormula='道のり＝速さ÷時間';expr=`${s} × ${t}`;wrongExpr=`${s} ÷ ${t}`;n=d;unitAnswer=d+p.d;wrongUnit=d+(p.d==='km'?'m':'km');
+ }else{
+  text=`${p.who}は、${sp}で${v}います。`;
+  ask=`${shownD}進むのに何${p.t}かかりますか。`;
+  formula='時間＝道のり÷速さ';wrongFormula='時間＝速さ÷道のり';expr=`${d} ÷ ${s}`;wrongExpr=`${s} ÷ ${d}`;n=t;unitAnswer=t+p.t;wrongUnit=t+pick(['時間','分','秒'].filter(x=>x!==p.t));
+ }
+ const facts={speed:type==='speed'?'？':sp,distance:type==='distance'?'？':shownD,time:type==='time'?'？':shownT};
+ const wrongN=differentNumber(n,type==='speed'?t:type==='time'?s:s+t);
+ const pairs=[[formula,wrongFormula],[expr,wrongExpr],[fmt(n),fmt(wrongN)],[unitAnswer,wrongUnit]];
+ return {type,target,text,ask,facts,hint,conversionKey,pairs,signature:[type,p.who,s,t,shownD,shownT].join('|'),mathKey:[type,s,t,p.d,p.t,conversionKey].join('|')};
+}
+let mode='mixed',includeConversion=false,questions=[],previousKeys=new Set(),index=0,stage=0,score=0,cleared=0,missed=false,solved=false,correctByStage=[0,0,0,0],chosenWrong=new Set();
+function makeRound(){const order=mode==='mixed'?shuffle([...ALL_TYPES,...ALL_TYPES]):Array(10).fill(mode);const seen=new Set();const out=[];const eligibleSlots=order.map((type,i)=>TYPES.includes(type)?i:-1).filter(i=>i>=0);const conversionSlots=includeConversion?new Set(shuffle(eligibleSlots).slice(0,4)):new Set();for(let i=0;i<10;i++){let q;for(let j=0;j<200;j++){q=makeQuestion(order[i],conversionSlots.has(i));if(!seen.has(q.mathKey)&&!previousKeys.has(q.mathKey))break;}seen.add(q.mathKey);out.push(q)}previousKeys=seen;return out}
+function view(id){for(const x of ['start','play','result'])$(x).hidden=x!==id;$('homeBtn').hidden=id!=='play';window.scrollTo(0,0)}
+function startRound(){includeConversion=$('convert').checked;questions=makeRound();index=stage=score=cleared=0;correctByStage=[0,0,0,0];view('play');render();}
+function hud(){ $('counter').textContent=`第 ${index+1} 問 / 10 問`; $('score').textContent=score;$('cleared').textContent=cleared;const value=index*4+stage+(solved?1:0);$('fill').style.width=(value/40*100)+'%';$('progress').setAttribute('aria-valuenow',value); }
+function el(tag,cls,txt){const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x}
+function render(){
+ const q=questions[index];missed=false;solved=false;chosenWrong=new Set();hud();$('tag').textContent='求めるもの：'+q.target;
+ const question=$('question');question.replaceChildren(document.createTextNode(q.text),el('span','ask',q.ask));
+ const facts=$('facts');facts.replaceChildren();facts.style.gridTemplateColumns=`repeat(${Object.keys(q.facts).length},minmax(0,1fr))`;for(const key of Object.keys(q.facts)){const f=el('div','fact'+(key===(q.targetKey||q.type)?' target':''));f.append(el('span','',names[key]),el('strong','',q.facts[key]));facts.append(f)}
+ $('hint').hidden=!q.hint||stage===0;$('hint').textContent=q.hint?(q.conversionKey==='speedUnit'?'時間の単位を確認：':'単位をそろえよう：')+q.hint:'';
+ $('stepbar').replaceChildren(...stageNames.map((n,i)=>{const x=el('div','step'+(i===stage?' current':i<stage?' done':''));x.append(el('span','',i<stage?'✓':i+1),document.createTextNode(n));return x}));
+ $('prompt').textContent=prompts[stage];const correct=q.pairs[stage][0];const options=shuffle(q.pairs[stage]);$('choices').replaceChildren();
+ options.forEach((value,i)=>{const b=el('button','choice');b.dataset.correct=String(value===correct);b.append(el('span','letter',i===0?'A':'B'),el('span','',value));b.addEventListener('click',()=>answer(b,value===correct));$('choices').append(b)});
+ $('feedback').className='feedback';$('feedback').textContent='A または B をタッチしよう。';$('nextBtn').disabled=true;$('nextBtn').textContent=stage===3?(index===9?'結果を見る ▶':'次の問題へ ▶'):'次のステップへ ▶';
+ const h=$('history');h.replaceChildren(el('span','label','ここまでの答え：'));for(let i=0;i<stage;i++)h.append(el('span','',q.pairs[i][0]));
+}
+const hints=['何を求めるのか、もう一度確認しよう。','言葉の式と、数字の順番を確認しよう。','もう一度、ゆっくり計算してみよう。','何時間・何分・何秒、または何m・何kmかを確認しよう。'];
+function answer(b,ok){if(solved||b.disabled)return;if(!ok){missed=true;b.classList.add('bad');b.disabled=true;$('feedback').className='feedback no';$('feedback').textContent='もう一度！ '+hints[stage];return;}
+ solved=true;b.classList.add('good');for(const x of $('choices').children)x.disabled=true;if(!missed){score+=points[stage];correctByStage[stage]++;}if(stage===3)cleared++;
+ $('feedback').className='feedback ok';$('feedback').textContent=(stage===3?'◎ 正解！ この問題をクリア！':'◎ 正解！')+(!missed?` ＋${points[stage]}点`:' よくできました！');$('nextBtn').disabled=false;$('history').append(el('span','',questions[index].pairs[stage][0]));hud();}
+function next(){if(!solved)return;if(stage<3){stage++;render()}else if(index<9){index++;stage=0;render()}else finish()}
+function finish(){view('result');$('finalScore').textContent=score;$('resultMsg').textContent=score===100?'パーフェクト！ ４つのステップを全部一発正解！':score>=80?'すばらしい！ もう一度、新しい問題にもチャレンジしよう。':'最後までやりとげたね！ くり返すと、もっと自信がつくよ。';$('summary').replaceChildren(...stageNames.map((n,i)=>{const box=el('div','',n);box.append(el('strong','',correctByStage[i]+' / 10'));return box}));}
+for(const b of document.querySelectorAll('.mode'))b.addEventListener('click',()=>{mode=b.dataset.mode;for(const x of document.querySelectorAll('.mode'))x.setAttribute('aria-pressed',String(x===b))});
+$('startBtn').addEventListener('click',startRound);$('againBtn').addEventListener('click',startRound);$('changeBtn').addEventListener('click',()=>view('start'));$('homeBtn').addEventListener('click',()=>{if(confirm('今の練習を終えて、コース選択に戻りますか？'))view('start')});$('nextBtn').addEventListener('click',next);
+</script></body></html>
